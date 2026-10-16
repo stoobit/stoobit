@@ -4,9 +4,6 @@
 - [Website](https://www.stoobit.com/)
 - `Swift` (`HTML, CSS, JS`)
 
-> [!NOTE]  
-> The website is hosted on my Raspberry Pi, which can sometimes cause it to be slow.
-
 ### stoobit analytics 
 - Check24 Scholarship Project
 - [GitHub](https://github.com/stoobit-analytics)
