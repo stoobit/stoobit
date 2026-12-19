@@ -10,4 +10,4 @@
 - [Website](https://analytics.stoobit.com/)
 
 ## Apps
-My apps are available on [stoobit.com](https://stoobit.com). Most of the source code is available here on GitHub.
+A list of my apps is available on [stoobit.com](https://stoobit.com) or on the [App Store](https://apps.apple.com/us/developer/till-bruegmann/id1690039205). Most of the source code is available here on GitHub.
